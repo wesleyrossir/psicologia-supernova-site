@@ -493,3 +493,12 @@ footer a:hover{color:var(--white);}
 .cookie-banner .cookie-actions{display:flex; gap:12px; flex-shrink:0;}
 .cookie-banner .btn-outline{border-color:rgba(255,255,255,.5); color:#fff;}
 .cookie-banner .btn-outline:hover{background:rgba(255,255,255,.08);}
+
+/* Destaque Omên no rodapé */
+.footer-omen{display:block; margin-top:22px; max-width:34ch; padding:16px 18px; border-radius:14px; background:var(--petrol); border:1px solid rgba(255,255,255,.14); color:var(--white); text-decoration:none; transition:background .2s, box-shadow .2s;}
+.footer-omen:hover{background:var(--petrol-dark); box-shadow:var(--shadow);}
+.footer-omen span{display:block;}
+.footer-omen-nome{font-family:'Newsreader',Georgia,serif; font-size:1.25rem; font-weight:600; margin-bottom:6px;}
+.footer-omen-desc{font-size:.88rem; line-height:1.5; color:rgba(255,255,255,.82);}
+.footer-omen-url{margin-top:10px; font-size:.9rem; font-weight:600; color:var(--sage-soft);}
+.footer-omen-parceria{margin-top:8px; padding-top:8px; border-top:1px solid rgba(255,255,255,.15); font-size:.78rem; letter-spacing:.04em; color:rgba(255,255,255,.6);}
