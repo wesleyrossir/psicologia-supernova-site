@@ -502,3 +502,18 @@ footer a:hover{color:var(--white);}
 .footer-omen-desc{font-size:.88rem; line-height:1.5; color:rgba(255,255,255,.82);}
 .footer-omen-url{margin-top:10px; font-size:.9rem; font-weight:600; color:var(--sage-soft);}
 .footer-omen-parceria{margin-top:8px; padding-top:8px; border-top:1px solid rgba(255,255,255,.15); font-size:.78rem; letter-spacing:.04em; color:rgba(255,255,255,.6);}
+
+/* Contatos por país (Brasil e Portugal) */
+.wa-float.wa-br::after{content:"WhatsApp Brasil";}
+.wa-float.wa-pt{bottom:98px;}
+.wa-float.wa-pt::after{content:"WhatsApp Portugal";}
+@media (prefers-reduced-motion: no-preference){ .wa-float.wa-pt{animation:none;} }
+@media (max-width:640px){
+  .wa-float.wa-br, .wa-float.wa-pt{width:auto; height:52px; padding:0 16px 0 12px; right:14px; bottom:14px;}
+  .wa-float.wa-pt{bottom:76px;}
+  .wa-float.wa-br::before, .wa-float.wa-pt::before{width:28px; height:28px;}
+  .wa-float.wa-br::after{display:block; content:"Brasil";}
+  .wa-float.wa-pt::after{display:block; content:"Portugal";}
+}
+@media (max-width:1120px){ .nav-cta .wa-nav{display:none;} }
+@media (max-width:920px){ .nav-toggle{margin-left:auto;} }
