@@ -544,5 +544,5 @@ footer a:hover{color:var(--white);}
 .ap-index a:hover{border-color:var(--petrol); color:var(--petrol);}
 .consult-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px 24px; max-width:900px; margin:0 auto 28px;}
 @media (max-width:700px){.consult-grid{grid-template-columns:1fr;}}
-.footer-omen-nome{display:flex; align-items:center; gap:10px;}
+.footer-omen .footer-omen-nome{display:flex; align-items:center; gap:10px;}
 .footer-omen-nome img{width:28px; height:28px; flex:none; display:block;}
