@@ -561,3 +561,6 @@ footer a:hover{color:var(--white);}
   .wa-dual a{padding:0 12px 0 9px; font-size:.82rem; gap:6px;}
   .wa-flag{width:34px; height:34px;}
 }
+/* espaco para o botao de WhatsApp nao cobrir o fim do rodape */
+footer{padding-bottom:112px;}
+@media (max-width:420px){footer{padding-bottom:100px;}}
