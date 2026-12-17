@@ -517,3 +517,30 @@ footer a:hover{color:var(--white);}
 }
 @media (max-width:1120px){ .nav-cta .wa-nav{display:none;} }
 @media (max-width:920px){ .nav-toggle{margin-left:auto;} }
+
+/* Abordagens e consultoria */
+#abordagens, #consultoria, .ap{scroll-margin-top:110px;}
+.care-card.link{display:flex; flex-direction:column; text-decoration:none; color:inherit;}
+.care-card .more{margin-top:auto; padding-top:14px; font-weight:600; font-size:.92rem; color:var(--petrol);}
+.care-card.link:hover .more{text-decoration:underline;}
+.ap-wrap{max-width:820px; margin:0 auto;}
+.ap{padding:44px 0; border-top:1px solid var(--line);}
+.ap:first-of-type{border-top:none;}
+.ap h2{font-size:clamp(1.6rem,3vw,2.1rem); margin-bottom:6px;}
+.ap .lead{color:var(--ink-soft); font-size:1.05rem;}
+.ap h3{font-size:1.05rem; margin:26px 0 10px;}
+.ap-steps{list-style:none; counter-reset:ap; padding:0; margin:0; display:grid; gap:12px;}
+.ap-steps li{counter-increment:ap; background:var(--white); border:1px solid var(--line); border-radius:14px; padding:16px 20px 16px 62px; position:relative;}
+.ap-steps li::before{content:counter(ap); position:absolute; left:18px; top:14px; width:28px; height:28px; border-radius:50%; background:var(--petrol); color:var(--white); font-weight:700; font-size:.9rem; display:flex; align-items:center; justify-content:center;}
+.ap-steps strong{display:block; color:var(--navy); margin-bottom:2px;}
+.ap-steps span{color:var(--ink-soft); font-size:.95rem;}
+.ap-note{background:var(--bg-alt); border-radius:14px; padding:16px 20px; color:var(--ink-soft); font-size:.95rem;}
+.ap-assoc{display:grid; gap:10px; margin:0; padding:0; list-style:none;}
+.ap-assoc li{background:var(--white); border:1px solid var(--line); border-radius:14px; padding:14px 18px;}
+.ap-assoc a{font-weight:600; color:var(--petrol);}
+.ap-assoc p{margin:4px 0 0; color:var(--ink-soft); font-size:.92rem;}
+.ap-index{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:0 0 10px; padding:0; list-style:none;}
+.ap-index a{display:inline-block; padding:8px 16px; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:var(--navy); font-weight:600; font-size:.9rem; background:var(--white);}
+.ap-index a:hover{border-color:var(--petrol); color:var(--petrol);}
+.consult-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px 24px; max-width:900px; margin:0 auto 28px;}
+@media (max-width:700px){.consult-grid{grid-template-columns:1fr;}}
