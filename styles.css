@@ -547,21 +547,16 @@ footer a:hover{color:var(--white);}
 .footer-omen .footer-omen-nome{display:flex; align-items:center; gap:10px;}
 .footer-omen-nome img{width:28px; height:28px; flex:none; display:block;}
 
-/* WhatsApp duplo: um botao, dois numeros (fundo verde do WhatsApp, bandeiras em 3D) */
-.wa-dual{position:fixed; right:18px; bottom:18px; z-index:60; display:flex; align-items:stretch; height:60px; border-radius:999px; overflow:hidden; background:#25D366; box-shadow:0 14px 32px -10px rgba(7,94,84,.55), 0 0 0 4px rgba(37,211,102,.22);}
-.wa-dual-ic{display:flex; align-items:center; justify-content:center; width:58px;}
-.wa-dual a{display:flex; align-items:center; gap:9px; padding:0 16px 0 12px; color:#073b1f; text-decoration:none; font-family:'Figtree',sans-serif; font-weight:800; font-size:.92rem; border-left:1.5px solid rgba(7,59,31,.28); transition:background .15s ease;}
+/* WhatsApp duplo compacto: icone + duas bandeiras em 3D, fundo verde do WhatsApp */
+.wa-dual{position:fixed; right:16px; bottom:16px; z-index:60; display:flex; align-items:stretch; height:36px; border-radius:999px; overflow:hidden; background:#25D366; box-shadow:0 8px 18px -8px rgba(7,94,84,.55), 0 0 0 3px rgba(37,211,102,.22);}
+.wa-dual-ic{display:flex; align-items:center; justify-content:center; width:34px;}
+.wa-dual-ic svg{width:22px; height:22px;}
+.wa-dual a{display:flex; align-items:center; justify-content:center; padding:0 10px; color:#073b1f; text-decoration:none; border-left:1.5px solid rgba(7,59,31,.28); transition:background .15s ease;}
 .wa-dual a:hover{background:rgba(255,255,255,.22);}
-.wa-dual a:focus-visible{outline:3px solid #073b1f; outline-offset:-5px;}
-.wa-flag{width:38px; height:38px; flex:none; border-radius:50%; filter:drop-shadow(0 3px 3px rgba(0,0,0,.35)); transition:transform .15s ease;}
-.wa-dual a:hover .wa-flag{transform:translateY(-1px) scale(1.06);}
-@media (max-width:420px){
-  .wa-dual{right:12px; bottom:12px; height:56px;}
-  .wa-dual-ic{width:50px;}
-  .wa-dual a{padding:0 12px 0 9px; font-size:.82rem; gap:6px;}
-  .wa-flag{width:34px; height:34px;}
-}
-/* texto do rodape em duas linhas, terminando antes do botao de WhatsApp */
-.footer-cfp{display:inline-block; text-align:left;}
-@media (min-width:761px){.footer-cfp{margin-right:340px;}}
-@media (max-width:760px){footer{padding-bottom:100px;}}
+.wa-dual a:focus-visible{outline:3px solid #073b1f; outline-offset:-4px;}
+.wa-dual-t{display:none;}
+.wa-flag{width:22px; height:22px; flex:none; border-radius:50%; filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)); transition:transform .15s ease;}
+.wa-dual a:hover .wa-flag{transform:translateY(-1px) scale(1.08);}
+/* frase do rodape continua, terminando antes do botao */
+@media (min-width:761px){.footer-cfp{margin-right:140px;}}
+@media (max-width:760px){footer{padding-bottom:64px;}}
